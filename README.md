@@ -6,7 +6,7 @@ Unlike conventional ATS tools that primarily rely on keyword matching, the syste
 
 The application provides ATS compatibility analysis, job description match percentage, skill gap identification, resume improvement suggestions, and AI-generated interview questions, helping candidates optimize their resumes for better career opportunities.
 
----
+
 
 ## Overview
 
