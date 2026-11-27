@@ -306,4 +306,3 @@ This project helped me gain practical experience in:
 
 🤖 Generative AI Enthusiast
 
-It motivates me to build more open-source AI projects.
